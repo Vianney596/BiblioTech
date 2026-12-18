@@ -1,129 +1,162 @@
 # 📚 BiblioTech
 
-**BiblioTech** est une application web de gestion de bibliothèque développée avec le framework Laravel. Elle permet de centraliser et de simplifier la gestion des ressources documentaires, des utilisateurs ainsi que des opérations d'emprunt et de retour de livres.
+**Application web de gestion d'une bibliothèque de département développée avec Laravel.**
 
-L'application a été développée de bout en bout avec Laravel, en utilisant Blade pour la création et le rendu des interfaces utilisateur.
+## 📌 Présentation du projet
 
-## 🎯 Objectifs du projet
+BiblioTech est une application web conçue pour informatiser et faciliter la gestion d'une bibliothèque de département.
 
-L'objectif principal de BiblioTech est de proposer une solution numérique permettant de faciliter l'administration et le suivi des activités d'une bibliothèque.
+Développée dans le cadre du module **Développement Backend avec Laravel**, cette application permet de centraliser la gestion des ressources documentaires, des auteurs, des genres littéraires ainsi que le suivi des emprunts effectués par les étudiants.
 
-L'application vise notamment à :
-- Centraliser les informations relatives aux livres, auteurs et catégories.
-- Simplifier la gestion des utilisateurs.
-- Assurer le suivi des emprunts et des retours.
-- Faciliter la gestion des retards et des pénalités.
-- Offrir une vue globale de l'activité de la bibliothèque grâce à un tableau de bord statistique.
+L'application a été développée entièrement avec Laravel, en utilisant **Blade** pour la conception et le rendu des interfaces utilisateur.
 
-## ✨ Fonctionnalités principales
+## 🎯 Objectifs
+
+Le projet vise principalement à mettre en pratique les concepts fondamentaux du développement backend avec Laravel, notamment :
+
+- La gestion des routes et des contrôleurs.
+- La création et l'évolution des bases de données avec les migrations.
+- La manipulation des données avec Eloquent ORM.
+- L'implémentation des opérations CRUD.
+- La validation des données avec les Form Requests.
+- La mise en place des relations entre les modèles.
+- La création d'interfaces dynamiques avec Blade.
+
+## ✨ Fonctionnalités
 
 ### 📖 Gestion des livres
-- Ajouter de nouveaux livres.
-- Modifier les informations des livres existants.
-- Supprimer des livres.
-- Consulter les livres enregistrés.
-
-### 🗂️ Gestion des catégories
-- Ajouter des catégories.
-- Modifier les catégories existantes.
-- Supprimer des catégories.
+- Ajouter un livre.
+- Consulter la liste des livres.
+- Afficher les détails d'un livre.
+- Modifier les informations d'un livre.
+- Supprimer un livre.
 
 ### ✍️ Gestion des auteurs
-- Enregistrer de nouveaux auteurs.
-- Modifier les informations des auteurs.
-- Supprimer des auteurs.
+- Ajouter des auteurs.
+- Consulter la liste des auteurs.
+- Afficher les livres associés à un auteur.
 
-### 👥 Gestion des utilisateurs
-- Ajouter et gérer les utilisateurs.
-- Modifier les informations des utilisateurs.
-- Consulter les utilisateurs enregistrés.
+### 🗂️ Gestion des genres
+- Ajouter des genres.
+- Consulter les genres disponibles.
+- Associer plusieurs genres à un même livre.
+- Filtrer les livres par genre.
 
-### 🔄 Gestion des emprunts et des retours
-- Enregistrer les emprunts de livres.
-- Suivre les emprunts en cours.
-- Enregistrer les retours de livres.
-- Consulter l'historique des opérations.
+### 🔄 Gestion des emprunts
+- Enregistrer un nouvel emprunt.
+- Consulter l'historique des emprunts d'un livre.
+- Suivre les dates d'emprunt et de retour.
 
-### ⏰ Gestion des retards et pénalités
-- Identifier les emprunts en retard.
-- Assurer le suivi des retards.
-- Gérer les pénalités associées.
+### ✅ Validation des données
+- Vérification des champs obligatoires.
+- Contrôle des longueurs des champs.
+- Vérification de l'unicité des ISBN.
+- Affichage des erreurs de validation dans les formulaires.
 
-### 🔐 Authentification et gestion des rôles
-- Authentification des utilisateurs.
-- Gestion des accès selon les rôles.
-- Protection des fonctionnalités de l'application.
+## 🏗️ Architecture et conception
 
-### 📊 Tableau de bord
-- Visualisation des statistiques de la bibliothèque.
-- Suivi global des activités.
-- Consultation des indicateurs de gestion.
+L'application repose sur l'architecture MVC (Model-View-Controller) proposée par Laravel.
+
+### Modèles et relations
+
+Le système repose sur quatre modèles principaux :
+
+| Modèle | Table | Rôle |
+|---|---|---|
+| Author | authors | Gestion des auteurs |
+| Book | books | Gestion des livres |
+| Genre | genres | Gestion des genres |
+| Loan | loans | Gestion des emprunts |
+
+Une table pivot `book_genre` assure la relation plusieurs-à-plusieurs entre les livres et les genres.
+
+### Relations Eloquent
+
+Les relations suivantes sont implémentées :
+
+- **Author → Book :** relation One-to-Many (`hasMany` / `belongsTo`).
+- **Book → Loan :** relation One-to-Many (`hasMany` / `belongsTo`).
+- **Book ↔ Genre :** relation Many-to-Many (`belongsToMany`).
 
 ## 🛠️ Technologies utilisées
 
-- **Backend :** PHP / Laravel
-- **Frontend :** Blade, HTML, CSS, JavaScript
-- **Moteur de templates :** Laravel Blade
-- **Base de données :** À préciser.
+- **PHP :** langage de programmation backend.
+- **Laravel :** framework backend.
+- **Blade :** moteur de templates de Laravel.
+- **HTML5 :** structure des interfaces.
+- **CSS3 :** mise en forme des interfaces.
+- **JavaScript :** interactions côté client.
+- **SQL :** gestion des données relationnelles.
 
 ## ⚙️ Prérequis
 
-Pour exécuter BiblioTech, il est nécessaire de disposer d'un environnement de développement compatible avec Laravel.
+Un environnement de développement compatible avec Laravel est nécessaire.
 
-Cet environnement doit notamment fournir PHP, Composer et un système de gestion de base de données compatible avec la configuration du projet.
+Il doit notamment disposer de :
+- PHP.
+- Composer.
+- Un système de gestion de base de données compatible avec la configuration du projet.
 
 ## 🚀 Installation
 
-1. Cloner le dépôt :
+### 1. Cloner le projet
 
-   ```bash
-   git clone URL_DU_DEPOT
-   ```
+```bash
+git clone URL_DU_DEPOT
+```
 
-2. Accéder au répertoire du projet :
+### 2. Accéder au dossier
 
-   ```bash
-   cd BiblioTech
-   ```
+```bash
+cd BiblioTech
+```
 
-3. Installer les dépendances :
+### 3. Installer les dépendances
 
-   ```bash
-   composer install
-   ```
+```bash
+composer install
+```
 
-4. Créer le fichier de configuration :
+### 4. Configurer l'environnement
 
-   ```bash
-   cp .env.example .env
-   ```
+```bash
+cp .env.example .env
+```
 
-5. Générer la clé de l'application :
+Configurer ensuite les informations de connexion à la base de données dans le fichier `.env`.
 
-   ```bash
-   php artisan key:generate
-   ```
+### 5. Générer la clé de l'application
 
-6. Configurer les paramètres de connexion à la base de données dans le fichier `.env`.
+```bash
+php artisan key:generate
+```
 
-7. Exécuter les migrations :
+### 6. Exécuter les migrations
 
-   ```bash
-   php artisan migrate
-   ```
+```bash
+php artisan migrate
+```
 
-8. Démarrer le serveur de développement :
+### 7. Démarrer le serveur
 
-   ```bash
-   php artisan serve
-   ```
+```bash
+php artisan serve
+```
 
 L'application sera accessible à l'adresse :
 
 `http://127.0.0.1:8000`
 
+## 📝 Particularités du projet
+
+BiblioTech a été conçu dans une démarche d'apprentissage pratique du framework Laravel.
+
+Les données sont enregistrées manuellement à travers les formulaires de l'application, conformément aux consignes du projet académique.
+
+Le projet met l'accent sur la compréhension et l'utilisation des mécanismes natifs de Laravel, sans recours à une API ou à une architecture backend externe.
+
 ## 👨‍💻 Auteur
 
-Projet développé dans le cadre d'un travail académique et personnel.
+Projet académique individuel réalisé dans le cadre du module **Développement Backend avec Laravel**.
 
-**BiblioTech — Une solution numérique pour simplifier la gestion des bibliothèques.**
+**BiblioTech — La gestion d'une bibliothèque simplifiée et centralisée.**
