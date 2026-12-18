@@ -1,58 +1,129 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📚 BiblioTech
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**BiblioTech** est une application web de gestion de bibliothèque développée avec le framework Laravel. Elle permet de centraliser et de simplifier la gestion des ressources documentaires, des utilisateurs ainsi que des opérations d'emprunt et de retour de livres.
 
-## About Laravel
+L'application a été développée de bout en bout avec Laravel, en utilisant Blade pour la création et le rendu des interfaces utilisateur.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🎯 Objectifs du projet
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+L'objectif principal de BiblioTech est de proposer une solution numérique permettant de faciliter l'administration et le suivi des activités d'une bibliothèque.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+L'application vise notamment à :
+- Centraliser les informations relatives aux livres, auteurs et catégories.
+- Simplifier la gestion des utilisateurs.
+- Assurer le suivi des emprunts et des retours.
+- Faciliter la gestion des retards et des pénalités.
+- Offrir une vue globale de l'activité de la bibliothèque grâce à un tableau de bord statistique.
 
-## Learning Laravel
+## ✨ Fonctionnalités principales
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 📖 Gestion des livres
+- Ajouter de nouveaux livres.
+- Modifier les informations des livres existants.
+- Supprimer des livres.
+- Consulter les livres enregistrés.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🗂️ Gestion des catégories
+- Ajouter des catégories.
+- Modifier les catégories existantes.
+- Supprimer des catégories.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+### ✍️ Gestion des auteurs
+- Enregistrer de nouveaux auteurs.
+- Modifier les informations des auteurs.
+- Supprimer des auteurs.
 
-## Agentic Development
+### 👥 Gestion des utilisateurs
+- Ajouter et gérer les utilisateurs.
+- Modifier les informations des utilisateurs.
+- Consulter les utilisateurs enregistrés.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+### 🔄 Gestion des emprunts et des retours
+- Enregistrer les emprunts de livres.
+- Suivre les emprunts en cours.
+- Enregistrer les retours de livres.
+- Consulter l'historique des opérations.
 
-```bash
-composer require laravel/boost --dev
+### ⏰ Gestion des retards et pénalités
+- Identifier les emprunts en retard.
+- Assurer le suivi des retards.
+- Gérer les pénalités associées.
 
-php artisan boost:install
-```
+### 🔐 Authentification et gestion des rôles
+- Authentification des utilisateurs.
+- Gestion des accès selon les rôles.
+- Protection des fonctionnalités de l'application.
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+### 📊 Tableau de bord
+- Visualisation des statistiques de la bibliothèque.
+- Suivi global des activités.
+- Consultation des indicateurs de gestion.
 
-## Contributing
+## 🛠️ Technologies utilisées
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- **Backend :** PHP / Laravel
+- **Frontend :** Blade, HTML, CSS, JavaScript
+- **Moteur de templates :** Laravel Blade
+- **Base de données :** À préciser.
 
-## Code of Conduct
+## ⚙️ Prérequis
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Pour exécuter BiblioTech, il est nécessaire de disposer d'un environnement de développement compatible avec Laravel.
 
-## Security Vulnerabilities
+Cet environnement doit notamment fournir PHP, Composer et un système de gestion de base de données compatible avec la configuration du projet.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 🚀 Installation
 
-## License
+1. Cloner le dépôt :
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+   ```bash
+   git clone URL_DU_DEPOT
+   ```
+
+2. Accéder au répertoire du projet :
+
+   ```bash
+   cd BiblioTech
+   ```
+
+3. Installer les dépendances :
+
+   ```bash
+   composer install
+   ```
+
+4. Créer le fichier de configuration :
+
+   ```bash
+   cp .env.example .env
+   ```
+
+5. Générer la clé de l'application :
+
+   ```bash
+   php artisan key:generate
+   ```
+
+6. Configurer les paramètres de connexion à la base de données dans le fichier `.env`.
+
+7. Exécuter les migrations :
+
+   ```bash
+   php artisan migrate
+   ```
+
+8. Démarrer le serveur de développement :
+
+   ```bash
+   php artisan serve
+   ```
+
+L'application sera accessible à l'adresse :
+
+`http://127.0.0.1:8000`
+
+## 👨‍💻 Auteur
+
+Projet développé dans le cadre d'un travail académique et personnel.
+
+**BiblioTech — Une solution numérique pour simplifier la gestion des bibliothèques.**
